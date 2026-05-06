@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/P-DennyGamingYT/ALCATRAZ-PF/main/loader.lua"))()
